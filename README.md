@@ -1,6 +1,7 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:03-11-2026
-
+## DATE: 03-11-2026
+## NAME: YOGAVARSHINI S
+## REF NO.: 26017818
 ## AIM:
 To create a 3D model from given orthographic projection.
 
